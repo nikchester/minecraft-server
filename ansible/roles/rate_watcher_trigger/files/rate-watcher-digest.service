@@ -5,8 +5,9 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
-# 204 = accepted. Retries cover short network or GitHub outages.
-ExecStart=/usr/bin/curl -fsS --retry 5 --retry-all-errors --retry-delay 30 --max-time 30 \
+# 204 = accepted. Retries only cover transient errors: a blind retry of an
+# accepted POST would send the digest twice.
+ExecStart=/usr/bin/curl -fsS --retry 5 --retry-delay 30 --max-time 30 \
   -X POST \
   -H @/etc/minecraft/secrets/rate-watcher-dispatch.header \
   -H "Accept: application/vnd.github+json" \
