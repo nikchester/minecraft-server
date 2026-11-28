@@ -54,7 +54,7 @@ gh workflow run provision.yml -f playbook=firewall
 
 ## Rate-Watcher Digest Timer
 
-The VPS also starts the daily currency digest of `nikchester/rate-watcher` at 09:00 Yerevan: GitHub's `schedule` trigger ran it up to 11 hours late. The `rate-watcher-digest.timer` unit calls the `workflow_dispatch` API of `daily-digest.yml`; the GitHub schedule stays as a fallback and skips the run when the digest was already sent that day. Missed 09:00 runs are not caught up after downtime.
+The VPS also starts the daily currency digest of `nikchester/rate-watcher` at 09:30 Yerevan: GitHub's `schedule` trigger ran it up to 11 hours late. The `rate-watcher-digest.timer` unit calls the `workflow_dispatch` API of `daily-digest.yml`; the GitHub schedule stays as a fallback and skips the run when the digest was already sent that day. Missed 09:30 runs are not caught up after downtime.
 
 Add `RATE_WATCHER_DISPATCH_TOKEN` to the `production` environment (see `docs/SECRETS.md`), then, after the change is merged to `main`:
 

@@ -6,7 +6,7 @@ on:
       playbook:
         description: >-
           Ansible playbook to apply (firewall changes only ufw; rate-watcher-trigger only the
-          09:00 digest timer; bootstrap configures the whole host)
+          09:30 digest timer; bootstrap configures the whole host)
         type: choice
         options:
           - firewall
