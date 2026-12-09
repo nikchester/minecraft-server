@@ -1,4 +1,5 @@
-minecraft_domain: minecraft.nikchester.ru
+# CHANGE ME: public DNS name of your server (also update Geyser advertise-addresses).
+minecraft_domain: minecraft.example.com
 minecraft_user: minecraft
 minecraft_group: minecraft
 minecraft_root: /srv/minecraft
