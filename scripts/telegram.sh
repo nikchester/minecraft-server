@@ -18,7 +18,8 @@ fi
 
 TOKEN=$(<"$TOKEN_FILE")
 CHAT_ID=$(<"$CHAT_FILE")
-TEXT="[$LEVEL] minecraft.nikchester.ru: $MESSAGE"
+SERVER_NAME=${MINECRAFT_SERVER_NAME:-$(hostname -f 2>/dev/null || hostname)}
+TEXT="[$LEVEL] ${SERVER_NAME}: $MESSAGE"
 
 curl -fsS \
   -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \

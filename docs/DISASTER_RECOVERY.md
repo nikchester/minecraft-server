@@ -14,7 +14,7 @@ RPO is best effort with up to 24 hours acceptable for this private server. RTO i
 
 1. Create a new Debian 13 minimal VPS manually.
 2. Add or confirm SSH key access for the owner/bootstrap user.
-3. Update `minecraft.nikchester.ru` DNS if the IP changed.
+3. Update your server DNS record if the IP changed.
 4. Confirm GitHub `production` secrets are still present.
 5. Prepare production inventory from `ansible/inventory/production/hosts.example.yml`.
 6. Run Ansible bootstrap.

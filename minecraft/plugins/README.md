@@ -24,4 +24,4 @@ Optional communication plugin (issue #20):
 
 Bedrock cross-play:
 
-- Geyser-Spigot and Floodgate allow Bedrock clients to join the Java server. Geyser's committed config sets `auth-type: floodgate` and listens on port `19132` with NetherNet transport; Bedrock clients connect to `minecraft.nikchester.ru:19132`. The production firewall allows this port over both TCP and UDP. AuthMe remains enabled, so Bedrock players use the server's AuthMe registration/login flow.
+- Geyser-Spigot and Floodgate allow Bedrock clients to join the Java server. Geyser's committed config sets `auth-type: floodgate` and listens on port `19132` with NetherNet transport; Bedrock clients connect to `<your-domain>:19132`. The production firewall allows this port over both TCP and UDP. AuthMe remains enabled, so Bedrock players use the server's AuthMe registration/login flow.
