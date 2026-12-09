@@ -6,6 +6,6 @@ bedrock:
     # The VPS's outbound UDP is NATed to other ports, so STUN-discovered
     # addresses are unreachable; advertise the public endpoint instead.
     advertise-addresses:
-      - "minecraft.nikchester.ru:19132"
+      - "minecraft.example.com:19132"  # CHANGE ME: your public host:port
 java:
   auth-type: floodgate
