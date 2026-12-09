@@ -3,5 +3,5 @@ all:
     minecraft_servers:
       hosts:
         minecraft-prod:
-          ansible_host: minecraft.nikchester.ru
+          ansible_host: minecraft.example.com  # your VPS hostname or IP
           ansible_user: debian
