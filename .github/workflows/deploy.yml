@@ -164,7 +164,7 @@ jobs:
 
       - name: Draft initial v1.0.0 release
         if: steps.baseline.outputs.initial == 'true'
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter.yml
           version: 1.0.0
@@ -172,7 +172,7 @@ jobs:
 
       - name: Draft next SemVer release
         if: steps.baseline.outputs.initial == 'false'
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter.yml
           commitish: ${{ github.sha }}
